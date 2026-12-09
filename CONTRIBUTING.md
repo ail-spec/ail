@@ -17,7 +17,11 @@ Adapters live in [`lib/providers/`](lib/providers/), one file per assistant. The
 - Default variants must be `https` and non-experimental.
 - Run `npm run status` and commit the regenerated `compatibility/STATUS.md` and `site/status.json`.
 
-### 3. Propose a change to the format
+### 3. Write or fix a guide
+
+Guides are practical how-tos published at [ail-spec.github.io/ail/guides](https://ail-spec.github.io/ail/guides/). Each one is a Markdown file in [`guides/`](guides/); see [`guides/README.md`](guides/README.md) for the format. Every compatibility claim in a guide must match the adapters and `compatibility/results.csv`, with the date of the test.
+
+### 4. Propose a change to the format
 
 Open an issue before writing a pull request. Describe the problem, not just the field you want. Larger ideas go in [`proposals/`](proposals/) as a short document first.
 
