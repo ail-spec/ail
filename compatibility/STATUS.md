@@ -49,7 +49,7 @@ What works today when a link tries to open an assistant with a prompt. "Opened" 
 | Assistant | Variant | URL | Evidence | Default | Note |
 |---|---|---|---|---|---|
 | ChatGPT | `chatgpt-web-q` | `https://chatgpt.com/?q={prompt}` | 🟢 observed | yes | Undocumented ?q= parameter. Device-tested: fills the composer when signed in; sends immediately when signed out. |
-| ChatGPT | `chatgpt-web-q-temporary` | `https://chatgpt.com/?q={prompt}&temporary-chat=true` | 🟢 observed | no (experimental) | Community-reported flag; keeps the chat out of history. |
+| ChatGPT | `chatgpt-web-q-temporary` | `https://chatgpt.com/?q={prompt}&temporary-chat=true` | 🟢 observed | no (experimental) | Community-reported flag; keeps the chat out of history. One iOS report (2026-12-14, Shortcuts Open URL, no ?q=): opened Safari, not the app; whether the chat was temporary is unknown. |
 | ChatGPT | `chatgpt-open` | `https://chatgpt.com/` | ✅ documented | yes | Opens the provider's normal entry point. No prompt is transferred; the person pastes it. |
 | Claude | `claude-web-q` | `https://claude.ai/new?q={prompt}` | 🟢 observed | yes | Undocumented ?q= parameter. Device-tested: fills the composer, never sends. A direct camera scan on iOS lost the message. |
 | Claude | `claude-native-scheme` | `claude://claude.ai/new?q={prompt}` | 🟢 observed | no (experimental) | Custom scheme. Opened the app with the message on iOS and Android. Fails if the app is not installed, so it should never be a default. |
@@ -74,6 +74,7 @@ What works today when a link tries to open an assistant with a prompt. "Opened" 
   - [Tenable TRA-2025-22 — ChatGPT prompt injection via ?q=](https://www.tenable.com/security/research/tra-2025-22) (security-advisory): Confirms q= is read by the web UI and (at the time) auto-submitted.
   - [OpenAI community — Query parameters in ChatGPT](https://community.openai.com/t/query-parameters-in-chatgpt/1027747) (third-party): Reports ?q=, &hints=search, &temporary-chat=true.
   - [OpenAI community — Deep linking for Custom GPTs (feature request)](https://community.openai.com/t/deep-linking-for-custom-gpts-with-url-parameters-launch-context/1370871) (third-party): Shows there is no official, stable deep-link mechanism.
+  - [OpenAI community — Temporary Chat from Apple Shortcuts (iOS)](https://community.openai.com/t/restore-the-start-a-temporary-chat-action-in-apple-shortcuts-ios/1428313) (third-party): One iOS report (2026-12-14): a Shortcuts Open URL action with ?temporary-chat=true opened Safari, not the app.
 
 ### Claude
 

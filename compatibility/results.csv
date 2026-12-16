@@ -19,6 +19,7 @@ ios,chatgpt,chatgpt-web-q-temporary,special-chars+non-English,,,,,,,,,,,
 ios,chatgpt,chatgpt-web-q-temporary,opened-from-QR-camera,,,,,,,,,,,
 ios,chatgpt,chatgpt-web-q-temporary,direct-QR-camera(no landing page),,,,,,,,,,,
 ios,chatgpt,chatgpt-web-q-temporary,opened-from-WhatsApp,,,,,,,,,,,
+ios,chatgpt,chatgpt-web-q-temporary,apple-shortcuts-open-url(no prompt),n,,,,Opened a Safari window instead of the app,observed,https://community.openai.com/t/restore-the-start-a-temporary-chat-action-in-apple-shortcuts-ios/1428313,2026-12-14,"iPhone (model, iOS and app version not reported); Apple Shortcuts ""Open URL"" action; ChatGPT app installed",third-party (OpenAI community),"URL was https://chatgpt.com/?temporary-chat=true, without ?q=. Reported: it did not open the app, only a window in Safari. Not reported: whether Safari opened a temporary chat (asked in the thread). One report, not one of our device tests."
 ios,chatgpt,chatgpt-open,app-installed+logged-in,,,,,,,,,,,
 ios,chatgpt,chatgpt-open,app-installed+logged-out,,,,,,,,,,,
 ios,chatgpt,chatgpt-open,app-not-installed+logged-in(web),,,,,,,,,,,

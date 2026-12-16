@@ -17,7 +17,7 @@ https://chatgpt.com/?q={prompt}
 | Variant | URL | Evidence |
 |---|---|---|
 | Prompt in the web link | `https://chatgpt.com/?q={prompt}` | Observed (device tests, 11 Nov 2026). Undocumented. |
-| Same, temporary chat | `https://chatgpt.com/?q={prompt}&temporary-chat=true` | Community-reported flag; not device-tested on phones. |
+| Same, temporary chat | `https://chatgpt.com/?q={prompt}&temporary-chat=true` | Community-reported flag; not device-tested on phones by us. One [iOS report](https://community.openai.com/t/restore-the-start-a-temporary-chat-action-in-apple-shortcuts-ios/1428313) (14 Dec 2026): `https://chatgpt.com/?temporary-chat=true`, with no `q`, opened Safari, not the app, which fits the app-site-association file below. |
 | Plain entry point | `https://chatgpt.com/` | Opens ChatGPT; no prompt. The person pastes it. |
 
 OpenAI has not documented a prefill parameter. Developers keep asking for one in the OpenAI community (for example, [deep linking for Custom GPTs](https://community.openai.com/t/deep-linking-for-custom-gpts-with-url-parameters-launch-context/1370871) and [custom URL schemes for the mobile app](https://community.openai.com/t/support-custom-url-schemes-or-intent-handlers-to-trigger-specific-behaviors-in-the-chatgpt-mobile-app/1255168)). That is why many answers, including some AI assistants, say it "isn't supported". It isn't documented; it does work on the devices below.

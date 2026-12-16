@@ -49,6 +49,12 @@ export const chatgpt: ProviderAdapter = {
       kind: "third-party",
       note: "Shows there is no official, stable deep-link mechanism.",
     },
+    {
+      title: "OpenAI community — Temporary Chat from Apple Shortcuts (iOS)",
+      url: "https://community.openai.com/t/restore-the-start-a-temporary-chat-action-in-apple-shortcuts-ios/1428313",
+      kind: "third-party",
+      note: "One iOS report (2026-12-14): a Shortcuts Open URL action with ?temporary-chat=true opened Safari, not the app.",
+    },
   ],
   lastVerified: "2026-11-11",
   verificationMethod: "device-tested",
@@ -71,7 +77,7 @@ export const chatgpt: ProviderAdapter = {
         strategy: "url-prefill",
         experimental: true,
         evidence: "observed",
-        note: "Community-reported flag; keeps the chat out of history.",
+        note: "Community-reported flag; keeps the chat out of history. One iOS report (2026-12-14, Shortcuts Open URL, no ?q=): opened Safari, not the app; whether the chat was temporary is unknown.",
       },
       copyAndOpen(chatgpt),
     ];
